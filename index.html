@@ -1,69 +1,67 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Pradeep Reddy Dodla — Senior Software Engineer building backend, cloud platform, and applied AI systems.">
-<title>Pradeep Reddy Dodla — Backend · Cloud · Applied AI</title><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#050816;color:#eef2ff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;line-height:1.6}
-#bg{position:fixed;inset:0;z-index:-3;background:radial-gradient(900px 600px at 15% 10%,rgba(59,130,246,.35),transparent 60%),radial-gradient(800px 600px at 85% 20%,rgba(168,85,247,.32),transparent 60%),radial-gradient(700px 700px at 50% 90%,rgba(16,185,129,.22),transparent 60%),#050816;animation:hue 14s ease-in-out infinite alternate}
-@keyframes hue{from{filter:hue-rotate(0)}to{filter:hue-rotate(35deg)}}
-#stars{position:fixed;inset:0;z-index:-2}#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(96,165,250,.28),transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s}
-.wrap{max-width:1020px;margin:auto;padding:0 22px}header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:90px 0 60px}
-.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:#93c5fd;font-weight:800;font-size:.8rem}
-h1{font-size:clamp(3rem,9vw,6.2rem);line-height:.98;margin:.3rem 0;background:linear-gradient(90deg,#fff,#93c5fd,#c4b5fd,#6ee7b7,#fff);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-@keyframes shine{to{background-position:220% center}}
-.role{font-size:clamp(1.25rem,3vw,1.8rem);color:#cbd5e1;min-height:2.6rem}.role b{color:#fff}#typed{color:#6ee7b7}.cursor{display:inline-block;width:3px;height:1.1em;background:#6ee7b7;vertical-align:-.15em;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-.lede{max-width:46rem;color:#aeb9d4;font-size:1.08rem}
-.btns a{display:inline-block;margin:18px 10px 0 0;padding:.75rem 1.35rem;border-radius:999px;text-decoration:none;font-weight:800;color:#e0e7ff;border:1px solid rgba(147,197,253,.55);background:rgba(255,255,255,.06);backdrop-filter:blur(8px);transition:.25s}
-.btns a:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 14px 34px rgba(59,130,246,.35)}.btns .primary{background:linear-gradient(90deg,#2563eb,#9333ea);color:#fff;border:0}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:42px 0 0}.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px;backdrop-filter:blur(10px)}
-.stat b{font-size:1.9rem;display:block;background:linear-gradient(90deg,#93c5fd,#6ee7b7);-webkit-background-clip:text;background-clip:text;color:transparent}.stat span{color:#aeb9d4;font-size:.9rem}
-.scrolldown{margin-top:52px;color:#93c5fd;animation:bounce 1.8s ease-in-out infinite;font-weight:700}@keyframes bounce{50%{transform:translateY(9px)}}
-section{padding:70px 0}h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:0 0 8px}.sub{color:#aeb9d4;margin:0 0 28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}.card{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:24px;backdrop-filter:blur(12px);transform-style:preserve-3d;transition:transform .18s ease,box-shadow .25s;overflow:hidden}
-.card:before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(147,197,253,.22),transparent 30%);animation:spin 7s linear infinite;pointer-events:none}@keyframes spin{to{transform:rotate(360deg)}}
-.card>*{position:relative}.card:hover{box-shadow:0 24px 60px rgba(37,99,235,.35)}.card h3{margin:.1rem 0}.meta{color:#93c5fd;font-size:.92rem;margin:.2rem 0 .7rem}ul{padding-left:1.1rem;margin:.4rem 0;color:#cbd5e1}li{margin:.35rem 0}
-.reveal{opacity:0;transform:translateY(38px) scale(.98);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
-.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid rgba(255,255,255,.14);padding:16px 0;background:rgba(255,255,255,.04)}.track{display:inline-block;animation:marq 26s linear infinite;font-weight:800;letter-spacing:.06em;color:#bfdbfe}@keyframes marq{to{transform:translateX(-50%)}}
-.tags span{display:inline-block;margin:5px;padding:.45rem .9rem;border-radius:999px;background:rgba(147,197,253,.14);border:1px solid rgba(147,197,253,.35);transition:.2s}.tags span:hover{transform:translateY(-4px) rotate(-2deg) scale(1.06);background:rgba(110,231,183,.22)}
-.timeline{border-left:2px solid rgba(147,197,253,.4);margin-left:8px;padding-left:26px}.tl{position:relative;margin:0 0 30px}.tl:before{content:"";position:absolute;left:-35px;top:6px;width:16px;height:16px;border-radius:50%;background:#60a5fa;box-shadow:0 0 0 6px rgba(96,165,250,.18),0 0 24px #60a5fa;animation:pulse 2s infinite}@keyframes pulse{50%{box-shadow:0 0 0 11px rgba(96,165,250,.08),0 0 34px #60a5fa}}
-footer{padding:60px 0 80px;color:#aeb9d4;text-align:center}a{color:#93c5fd}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body><div id="bg"></div><canvas id="stars"></canvas><div id="glow"></div>
-<header class="wrap"><p class="eyebrow">Senior Software Engineer · Dallas, TX · Remote</p><h1>Pradeep<br>Reddy Dodla</h1>
-<p class="role">I build <span id="typed"></span><span class="cursor"></span></p>
-<p class="lede">Backend, cloud platform, and applied AI systems at enterprise scale. At Oracle Cloud Infrastructure I build control-plane and data-plane services for first-party and third-party SaaS — and the AI automation that runs them.</p>
-<p class="btns"><a class="primary" href="https://www.linkedin.com/in/pradeepreddydodla/">LinkedIn ↗</a><a href="https://github.com/pradeepreddydodla">GitHub ↗</a><a href="mailto:reddypradeepdodla@gmail.com">Email me</a></p>
-<div class="stats"><div class="stat"><b data-count="100000" data-suffix="+">0</b><span>customer environments migrated to Oracle Gen2 cloud</span></div><div class="stat"><b>4 wks → mins</b><span>region onboarding development effort</span></div><div class="stat"><b>hrs → mins</b><span>on-call ticket resolution with AI agents</span></div><div class="stat"><b>0</b><span>downtime migrating terabytes at Dow Jones</span></div></div>
-<p class="scrolldown">↓ Scroll for the story</p></header>
-<div class="marquee"><div class="track">JAVA ✦ PYTHON ✦ KUBERNETES ✦ OCI ✦ AWS ✦ GENERATIVE AI ✦ AI AGENTS ✦ MCP ✦ RAG ✦ MICROSERVICES ✦ DISTRIBUTED SYSTEMS ✦ SPRING BOOT ✦ JAVA ✦ PYTHON ✦ KUBERNETES ✦ OCI ✦ AWS ✦ GENERATIVE AI ✦ AI AGENTS ✦ MCP ✦ RAG ✦ MICROSERVICES ✦ DISTRIBUTED SYSTEMS ✦ SPRING BOOT ✦&nbsp;</div></div>
-<section class="wrap"><h2 class="reveal">Recent work</h2><p class="sub reveal">Hover the cards — they tilt. Everything here is real, shipped, and measured.</p><div class="grid">
-<article class="card reveal tilt"><h3>☁️ Senior Software Engineer — Oracle OCI</h3><p class="meta">Apr 2024 – Present · OCI Marketplace team</p><ul><li>Automated control/data-plane onboarding to new regions: <b>up to 4 weeks → minutes</b>.</li><li>Helped migrate <b>thousands of subscriptions &amp; 100,000+ environments</b> to Oracle Gen2 cloud.</li><li>Integrated OCI Generative AI into Java services across <b>hundreds of SaaS offerings</b>.</li><li>Built agent skills &amp; MCP servers: ticket resolution <b>hours → minutes</b>, backlog <b>hundreds → zero</b>.</li><li>Moved services to managed Kubernetes, saving <b>~1 dev-day/week</b>.</li></ul></article>
-<article class="card reveal tilt"><h3>📰 Senior Software Engineer — Dow Jones</h3><p class="meta">Jan 2023 – Apr 2024</p><ul><li>Owner &amp; 24/7 on-call for Companies &amp; Executives, Due Diligence Reports, and Risk &amp; Compliance.</li><li>Data covering <b>millions of companies and executives</b>.</li><li>Migrated <b>terabytes</b> to the latest MarkLogic version with <b>zero downtime</b> under live traffic.</li><li>Event-driven billing, platform modernization, search &amp; sync improvements.</li></ul></article>
-<article class="card reveal tilt"><h3>🏆 Innovation Excellence Award</h3><p class="meta">Oracle · 2018 · Product GA launch</p><p>Recognized as part of the team that shipped a major Oracle product GA — the start of a run from intern to senior engineer across four levels at Oracle.</p></article>
-<article class="card reveal tilt"><h3>🤖 AI automation, in production</h3><p class="meta">Agents · MCP · GenAI</p><ul><li>Codex/Cline skills for ticket triage, metrics analysis, and ops reporting.</li><li>Promoted an org-wide “AI pack” framework for sharing agent skills.</li><li>Hackathon: AI-assisted SaaS provisioning on Kubernetes via Config Operator.</li></ul></article>
-</div></section>
-<section class="wrap"><h2 class="reveal">The journey</h2><p class="sub reveal">Intern → senior engineer → founder mindset, all the way.</p><div class="timeline">
-<div class="tl reveal"><h3>Senior Member of Technical Staff — Oracle</h3><p class="meta">Jul – Nov 2021</p><p>Built the routing system for DX4C Fabric; delivered Demystifying Fabric technical sessions; mentored developers.</p></div>
-<div class="tl reveal"><h3>Member of Technical Staff — Oracle</h3><p class="meta">Aug 2020 – Jun 2021</p><p>Java 11 Spring Boot/Helidon microservices, Kubernetes event-driven systems and caching for DX4C, OCI API Gateway &amp; Serverless Functions.</p></div>
-<div class="tl reveal"><h3>Software Developer — Oracle</h3><p class="meta">Jul 2019 – Jul 2020</p><p>Customer-facing TMF APIs, eventing frameworks, cloud-native SaaS for billing, CRM &amp; payments, OAuth 2.0 security.</p></div>
-<div class="tl reveal"><h3>Project Intern — Oracle</h3><p class="meta">Jul 2018 – Jul 2019</p><p>End-to-end CI/CD pipelines, infrastructure as code, Selenium automation, SVN → Git, Kubernetes &amp; service mesh tooling.</p></div>
-<div class="tl reveal"><h3>Graduate Teaching Assistant — University of North Texas</h3><p class="meta">Jan – Dec 2022</p><p>Supported teaching for 100+ business-major students and tutored in the IT &amp; Decision Sciences lab.</p></div>
-<div class="tl reveal"><h3>Co-Founder — IZero</h3><p class="meta">Dec 2016 – Jul 2018</p><p>Websites, IoT smart solutions, and AI projects for organizations in Bangalore and Hyderabad — turning customer ideas into working business solutions.</p></div>
-</div></section>
-<section class="wrap"><h2 class="reveal">Toolbox</h2><p class="tags reveal"><span>Java</span><span>Python</span><span>Spring Boot</span><span>Helidon</span><span>Microservices</span><span>Kubernetes</span><span>Docker</span><span>OCI</span><span>AWS</span><span>Kafka</span><span>OAuth 2.0</span><span>REST APIs</span><span>Generative AI</span><span>AI Agents</span><span>MCP Servers</span><span>Agent Skills</span><span>RAG</span><span>CI/CD</span><span>Terraform</span><span>SQL</span><span>MarkLogic</span></p></section>
-<section class="wrap"><div class="grid">
-<article class="card reveal tilt"><h3>🎓 Education</h3><p><b>MBA in Business Analytics</b><br>University of North Texas · 2023</p><p><b>Master's in Software Engineering</b><br>Vellore Institute of Technology · 2019</p></article>
-<article class="card reveal tilt"><h3>📄 Publication</h3><p>Co-author, “Efficient License Plate Recognition System with Smarter Interpretation Through IoT,” Springer (2018), cited 24 times.</p><p><a href="https://doi.org/10.1007/978-981-13-1595-4_16">Read it ↗</a></p></article>
-</div></section>
-<footer class="wrap reveal"><h2>Let's build something that removes real work.</h2><p>I enjoy understanding business problems and shipping practical technical solutions.</p><p class="btns"><a class="primary" href="mailto:reddypradeepdodla@gmail.com">reddypradeepdodla@gmail.com</a><a href="https://www.linkedin.com/in/pradeepreddydodla/">LinkedIn</a><a href="https://github.com/pradeepreddydodla">GitHub</a></p><p>© Pradeep Reddy Dodla · Dallas, TX</p></footer>
+<meta name="description" content="Pradeep Reddy Dodla — Senior Software Engineer. Follow the hero across the city.">
+<title>Pradeep Reddy Dodla — The City Tour</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#12233f;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;line-height:1.65;background:linear-gradient(#7dd3fc 0%,#bae6fd 38%,#e0f2fe 68%,#fef9c3 100%)}
+.sun{position:fixed;top:5vh;right:7vw;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 38% 38%,#fffbeb,#fde047 55%,#f59e0b);box-shadow:0 0 80px 34px rgba(253,224,71,.55);z-index:0;animation:sunfloat 7s ease-in-out infinite}@keyframes sunfloat{50%{transform:translateY(12px) scale(1.04)}}
+.cloud{position:fixed;z-index:0;background:#fff;border-radius:999px;opacity:.92;filter:drop-shadow(0 10px 14px rgba(56,130,246,.18));animation:drift linear infinite}
+.cloud:before,.cloud:after{content:"";position:absolute;background:#fff;border-radius:50%}.cloud:before{width:55%;height:170%;left:16%;top:-95%}.cloud:after{width:38%;height:120%;right:14%;top:-60%}
+@keyframes drift{from{transform:translateX(-28vw)}to{transform:translateX(118vw)}}
+.city{position:fixed;left:0;right:0;bottom:0;height:32vh;z-index:1;pointer-events:none;display:flex;align-items:flex-end;gap:4px;padding:0 2px}
+.bld{flex:1;position:relative;overflow:hidden;border-top:3px solid rgba(255,255,255,.75);border-radius:6px 6px 0 0}
+.bld i{position:absolute;width:8px;height:10px;background:rgba(224,242,254,.95);border-radius:2px;box-shadow:inset 0 0 3px #7dd3fc}
+#hero{position:fixed;left:0;top:15vh;width:195px;z-index:5;pointer-events:none;filter:drop-shadow(0 18px 20px rgba(30,64,175,.35));transition:transform .12s linear}
+#hero .bob{animation:bob 1.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-13px) rotate(-2deg)}}
+.cape{transform-origin:88px 62px;animation:cape .7s ease-in-out infinite alternate}@keyframes cape{from{transform:rotate(0)}to{transform:rotate(5deg) skewX(-4deg)}}
+#bubble{position:fixed;z-index:6;max-width:255px;background:#fff;color:#12233f;border:3px solid #12233f;border-radius:18px;padding:11px 15px;font-weight:800;box-shadow:6px 6px 0 rgba(18,35,63,.9);pointer-events:none}
+#bubble:after{content:"";position:absolute;left:34px;bottom:-15px;border:7px solid transparent;border-top:14px solid #12233f;border-bottom:0}
+main{position:relative;z-index:3}.stop{min-height:100vh;display:flex;align-items:center;padding:100px 22px 36vh}
+.card{max-width:620px;margin:auto;background:rgba(255,255,255,.88);border:3px solid #12233f;border-radius:26px;padding:34px;backdrop-filter:blur(10px);box-shadow:10px 10px 0 rgba(18,35,63,.9)}
+.card.right{margin-right:max(22px,6vw)}.card.left{margin-left:max(22px,6vw)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:#b91c1c;font-weight:900;font-size:.78rem;margin:0}
+h1{font-size:clamp(2.7rem,8vw,5.2rem);line-height:1;margin:.25rem 0}h2{font-size:clamp(1.9rem,5vw,2.8rem);margin:.2rem 0 .5rem}p{color:#334155}.big{font-size:1.18rem;color:#1e293b}
+.btns a{display:inline-block;margin:14px 9px 0 0;padding:.72rem 1.3rem;border-radius:999px;text-decoration:none;font-weight:800;color:#12233f;border:2.5px solid #12233f;background:#fff;transition:.25s}.btns a:hover{transform:translateY(-3px) scale(1.04);box-shadow:5px 5px 0 #12233f}.btns .primary{background:linear-gradient(90deg,#dc2626,#2563eb);color:#fff}
+.reveal{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .85s,transform .85s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
+.tags span{display:inline-block;margin:5px;padding:.42rem .85rem;border-radius:999px;background:#e0f2fe;border:2px solid #38bdf8;font-weight:700;transition:.2s}.tags span:hover{transform:translateY(-4px) rotate(-2deg);background:#fecaca;border-color:#ef4444}
+.route{list-style:none;padding:0;margin:0}.route li{padding:11px 0;border-bottom:2px dashed #bae6fd}.route span{color:#0369a1;font-size:.92rem;font-weight:700}
+.progress{position:fixed;top:0;left:0;height:6px;background:linear-gradient(90deg,#dc2626,#f59e0b,#2563eb);z-index:9;width:0}
+@media(max-width:640px){#hero{width:130px}#bubble{max-width:195px;font-size:.9rem}.card{padding:24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body><div class="sun"></div><div class="city" id="city"></div><div class="progress" id="bar"></div>
+<div id="bubble">Hi! I'm Pradeep. Scroll — I'll fly you through my story! 🦸</div>
+<div id="hero"><div class="bob"><svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Superhero flying">
+<path class="cape" d="M92 58 C40 40 8 66 2 108 C34 96 62 104 96 88 Z" fill="#dc2626"/>
+<path d="M88 70 L34 96 L26 84 L76 54 Z" fill="#1d4ed8"/><path d="M92 86 L44 122 L34 110 L80 72 Z" fill="#2563eb"/>
+<ellipse cx="26" cy="90" rx="11" ry="7" fill="#b91c1c" transform="rotate(-24 26 90)"/><ellipse cx="38" cy="117" rx="11" ry="7" fill="#b91c1c" transform="rotate(-38 38 117)"/>
+<path d="M84 52 Q128 38 152 58 Q150 88 116 96 Q88 92 80 72 Z" fill="#2563eb"/>
+<path d="M104 58 L124 50 L132 70 L118 86 L102 76 Z" fill="#facc15" stroke="#b91c1c" stroke-width="3"/><text x="112" y="76" font-size="19" font-weight="900" fill="#b91c1c" font-family="Arial">P</text>
+<path d="M142 58 L196 34 L202 46 L154 76 Z" fill="#2563eb"/><circle cx="203" cy="39" r="9" fill="#f2c29b"/>
+<path d="M138 82 L178 96 L172 108 L130 94 Z" fill="#1d4ed8"/><circle cx="178" cy="102" r="8" fill="#f2c29b"/>
+<circle cx="164" cy="46" r="21" fill="#f2c29b"/><path d="M143 42 Q146 20 168 24 Q188 28 185 46 Q176 34 162 36 Q148 38 143 42Z" fill="#1f2937"/>
+<path d="M150 46 Q164 40 180 45 L178 56 Q164 60 152 55Z" fill="#111827"/><circle cx="160" cy="49" r="2.6" fill="#fff"/><circle cx="172" cy="49" r="2.6" fill="#fff"/>
+<path d="M160 63 Q168 68 176 62" stroke="#9a3412" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg></div></div>
+<main>
+<section class="stop" data-say="Hi! I'm Pradeep. Scroll — I'll fly you through my story! 🦸"><div class="card left reveal"><p class="eyebrow">Senior Software Engineer · Dallas, TX</p><h1>Pradeep Reddy Dodla</h1><p class="big">I build backend, cloud platform, and applied AI systems. Follow the hero across the city — each stop is one chapter.</p><p class="btns"><a class="primary" href="#now">Start the flight ↓</a><a href="https://www.linkedin.com/in/pradeepreddydodla/">LinkedIn</a><a href="https://github.com/pradeepreddydodla">GitHub</a></p></div></section>
+<section class="stop" id="now" data-say="First stop: where I work today — the cloud! ☁️"><div class="card right reveal"><p class="eyebrow">Stop 1 · Today</p><h2>Oracle Cloud Infrastructure</h2><p class="big">Control-plane and data-plane engineering for SaaS services, plus AI automation that removes manual work for engineering and operations teams.</p><p>Java · Python · Kubernetes · Generative AI · AI agents · MCP</p></div></section>
+<section class="stop" data-say="Before that: data, news, and zero-downtime heroics. 📰"><div class="card left reveal"><p class="eyebrow">Stop 2 · Before OCI</p><h2>Dow Jones</h2><p class="big">Senior Software Engineer owning data products covering millions of companies and executives — including a terabytes-scale database migration with zero downtime.</p></div></section>
+<section class="stop" data-say="Every hero has an origin story. Mine starts as an intern. 🌱"><div class="card right reveal"><p class="eyebrow">Stop 3 · The origin story</p><h2>Intern → Senior Engineer</h2><ul class="route"><li><b>Oracle</b> — Project Intern → Software Developer → Member of Technical Staff → Senior Member of Technical Staff <span>2018–2021</span></li><li><b>University of North Texas</b> — Graduate Teaching Assistant <span>2022</span></li><li><b>IZero</b> — Co-Founder, websites, IoT &amp; AI projects <span>2016–2018</span></li></ul></div></section>
+<section class="stop" data-say="My superpowers? Mostly deleting manual work. ⚡"><div class="card left reveal"><p class="eyebrow">Stop 4 · Superpowers</p><h2>The toolbox</h2><p class="tags"><span>Java</span><span>Python</span><span>Spring Boot</span><span>Microservices</span><span>Kubernetes</span><span>OCI</span><span>AWS</span><span>Generative AI</span><span>AI Agents</span><span>MCP</span><span>RAG</span><span>CI/CD</span></p></div></section>
+<section class="stop" data-say="Training montage: two master's degrees. 🎓"><div class="card right reveal"><p class="eyebrow">Stop 5 · Training</p><h2>Education &amp; research</h2><p class="big">MBA in Business Analytics — University of North Texas<br>Master's in Software Engineering — Vellore Institute of Technology</p><p>Co-author of a Springer paper on license-plate recognition with IoT. <a href="https://doi.org/10.1007/978-981-13-1595-4_16">Read it ↗</a></p></div></section>
+<section class="stop" data-say="End of the tour! Now let's build something. 🚀"><div class="card reveal"><p class="eyebrow">Final stop · Your move</p><h2>Let's build something that removes real work.</h2><p class="big">I enjoy understanding business problems and shipping practical technical solutions.</p><p class="btns"><a class="primary" href="mailto:reddypradeepdodla@gmail.com">Email me</a><a href="https://www.linkedin.com/in/pradeepreddydodla/">LinkedIn</a><a href="https://github.com/pradeepreddydodla">GitHub</a></p><p>© Pradeep Reddy Dodla · Dallas, TX</p></div></section>
+</main>
 <script>
-const words=["cloud control planes.","AI agents that resolve tickets.","GenAI in production Java.","Kubernetes platforms.","automation that deletes toil.","systems at 100k-environment scale."];
-let wi=0,ci=0,del=false;const t=document.getElementById('typed');
-(function type(){const w=words[wi];t.textContent=w.slice(0,ci);if(!del){ci++;if(ci>w.length){del=true;return setTimeout(type,1500)}}else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length}}setTimeout(type,del?34:62)})();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+const city=document.getElementById('city'),cols=['#93c5fd','#fca5a5','#fcd34d','#a7f3d0','#c4b5fd','#fda4af','#67e8f9'];
+for(let i=0;i<26;i++){const b=document.createElement('div');b.className='bld';const h=28+Math.random()*68;b.style.height=h+'%';b.style.background=`linear-gradient(${cols[i%cols.length]},#475569)`;
+for(let w=0;w<h/4;w++){const s=document.createElement('i');s.style.left=(8+Math.random()*78)+'%';s.style.top=(6+Math.random()*86)+'%';b.appendChild(s)}city.appendChild(b)}
+for(let i=0;i<7;i++){const c=document.createElement('div');c.className='cloud';const w=90+Math.random()*130;c.style.width=w+'px';c.style.height=(w*.32)+'px';c.style.top=(4+Math.random()*34)+'vh';c.style.left='0';c.style.animationDuration=(46+Math.random()*46)+'s';c.style.animationDelay=(-Math.random()*60)+'s';document.body.appendChild(c)}
+const hero=document.getElementById('hero'),bubble=document.getElementById('bubble'),bar=document.getElementById('bar');
+function fly(){const max=document.documentElement.scrollHeight-innerHeight,p=max>0?scrollY/max:0;bar.style.width=(p*100)+'%';
+const x=4+p*(innerWidth*.72),y=Math.sin(p*Math.PI*5)*46+p*innerHeight*.16,tilt=Math.cos(p*Math.PI*5)*9;
+hero.style.transform=`translate(${x}px,${y}px) rotate(${tilt}deg)`;
+bubble.style.left=Math.min(x+52,innerWidth-275)+'px';bubble.style.top=(innerHeight*.15+y-86)+'px'}
+addEventListener('scroll',fly,{passive:true});addEventListener('resize',fly);fly();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('[data-count]').forEach(el=>{const end=+el.dataset.count,suf=el.dataset.suffix||'';let s=null;function step(ts){if(!s)s=ts;const p=Math.min((ts-s)/1800,1);el.textContent=Math.floor(end*(1-Math.pow(1-p,3))).toLocaleString()+suf;if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)});
-document.querySelectorAll('.tilt').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*9}deg) rotateY(${x*11}deg) translateY(-4px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
-const glow=document.getElementById('glow');addEventListener('mousemove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
-const cv=document.getElementById('stars'),ctx=cv.getContext('2d');let W,H,pts=[],mx=-999,my=-999;
-function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;pts=Array.from({length:Math.min(150,W/9)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45,r:Math.random()*1.8+.4}))}size();addEventListener('resize',size);addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
-(function draw(){ctx.clearRect(0,0,W,H);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<130){p.x+=dx/d*1.4;p.y+=dy/d*1.4}ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fillStyle='rgba(147,197,253,.85)';ctx.fill()}
-for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<115){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.strokeStyle=`rgba(96,165,250,${(1-d/115)*.28})`;ctx.stroke()}}requestAnimationFrame(draw)})();
+const say=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)bubble.textContent=e.target.dataset.say}),{threshold:.55});
+document.querySelectorAll('.stop').forEach(el=>say.observe(el));
 </script></body></html>
